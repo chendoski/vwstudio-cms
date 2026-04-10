@@ -1,0 +1,6 @@
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.hero-slide{min-height:68vh;background:linear-gradient(135deg,#0d6efd 0%,#6610f2 100%);color:#fff}
+.hero-slide .overlay{background:rgba(0,0,0,.28);min-height:68vh}
+.section-pad{padding:4rem 0}.card-hover{transition:transform .2s ease,box-shadow .2s ease}.card-hover:hover{transform:translateY(-4px);box-shadow:0 1rem 2rem rgba(0,0,0,.08)}
+.gallery-card img{height:240px;object-fit:cover}.blog-thumb{height:220px;object-fit:cover}.page-hero{background:#f8f9fa;padding:4rem 0 2rem}.navbar .nav-list,.navbar .submenu{list-style:none;margin:0;padding:0;display:flex;gap:1rem}.navbar .submenu{display:none;position:absolute;background:#fff;padding:1rem;box-shadow:0 .5rem 1rem rgba(0,0,0,.08)}
+.navbar li{position:relative}.navbar li:hover>.submenu{display:block}.footer-cta{background:#0b1020;color:#fff}.footer-cta a{color:#fff;text-decoration:none}

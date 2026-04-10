@@ -1,0 +1,8 @@
+<footer class="mt-20 border-t border-slate-200 bg-slate-950 text-slate-200">
+  <div class="mx-auto grid max-w-7xl gap-10 px-6 py-16 lg:grid-cols-3 lg:px-8">
+    <div><h3 class="text-lg font-semibold">{{ settings:site_name }}</h3><p class="mt-4 text-sm leading-7 text-slate-400">Tailwind-powered starter theme for clean marketing pages, portfolios, and content-rich sites.</p></div>
+    <div><h4 class="text-sm font-semibold uppercase tracking-[0.2em] text-slate-500">Explore</h4><div class="mt-4 text-sm">{{ navigation:links group="footer" class="space-y-3" }}</div></div>
+    <div><h4 class="text-sm font-semibold uppercase tracking-[0.2em] text-slate-500">Info</h4><p class="mt-4 text-sm text-slate-400">{{ settings:site_slogan }}</p><p class="mt-2 text-sm text-slate-400">{{ settings:contact_email }}</p></div>
+  </div>
+  <div class="border-t border-white/10 px-6 py-6 text-center text-xs text-slate-500">&copy; {{ helper:date format="Y" }} {{ settings:site_name }}</div>
+</footer>

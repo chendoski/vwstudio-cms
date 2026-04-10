@@ -1,0 +1,83 @@
+<!-- Footer -->
+<footer class="text-center">
+	<div class="footer-above">
+		<div class="container">
+			<div class="row">
+				<div class="footer-col col-md-4">
+					<h3>Livingston Rod Company</h3>
+					<p class="text-center">{{ theme:image file="LIVINGSTON-ROD-logo-sq-fff-notext.png" class="footer-logo" alt="Livingston Rod Company Logo - white" > }}</p>
+					<p>At Livingston Rod we are a boutique manufacturer of Made in Montana Graphite and Fiberglass Fly Rods, hand built, one at a time.</p>
+					<p><a href="{{ site:url }}about-us" class="btn btn-info">Learn More</a></p>
+
+				</div>
+
+				<div class="footer-col col-md-4">
+					<h3>Around the Web</h3>
+					<ul class="list-inline">
+						<li>
+							<a href="https://www.instagram.com/livingstonrodco/" class="btn-social btn-outline" target="_blank"><i class="fa fa-fw fa-instagram"></i></a>
+						</li>
+						<li>
+							<a href="https://www.facebook.com/Livingston-Rod-Company-277257215654668/" class="btn-social btn-outline" target="_blank"><i class="fa fa-fw fa-facebook"></i></a>
+						</li>
+						<!--<li>
+							<a href="#" class="btn-social btn-outline"><i class="fa fa-fw fa-google-plus"></i></a>
+						</li>
+						<li>
+							<a href="#" class="btn-social btn-outline"><i class="fa fa-fw fa-twitter"></i></a>
+						</li>
+						<li>
+							<a href="#" class="btn-social btn-outline"><i class="fa fa-fw fa-linkedin"></i></a>
+						</li>-->
+
+					</ul>
+				</div>
+
+				<div class="footer-col col-md-4">
+					<h3>Location</h3>
+					<p>PO Box 274<br>
+						Livingston, Montana 59047</p>
+					<p><a href="tel:406-570-3446" class="btn btn-info">406-570-3446</a> <a href="{{ site:url }}contact" class="btn btn-info">Email</a></p>
+
+
+				</div>
+
+			</div>
+		</div>
+	</div>
+	<div class="footer-below">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-12">
+					{{ helper:date format="Y" }} <a href="{{ url:site }}">{{ settings:site_name }}</a> {{ helper:lang line="all_right_reserved" }}
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+
+
+
+
+<!-- Scroll to Top Button (Only visible on small and extra-small screen sizes) -->
+<!--<div class="scroll-top page-scroll visible-xs visible-sm">
+	<a class="btn btn-primary" href="#page-top">
+		<i class="fa fa-chevron-up"></i>
+	</a>
+</div>-->
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+
+
+{{ asset:js file="bootstrap.min.js" }}
+{{ asset:js file="jquery.easing.min.js" }}
+{{ asset:js file="classie.js" }}
+{{ asset:js file="cbpAnimatedHeader.js" }}
+{{ if { url:segments segment="1" } == "contact" }}
+{{ asset:js file="jqBootstrapValidation.js" }}
+{{ asset:js file="contact_me.js" }}
+{{ endif }}
+{{ asset:js file="freelancer.js" }}
+
+{{ asset:render_js }}

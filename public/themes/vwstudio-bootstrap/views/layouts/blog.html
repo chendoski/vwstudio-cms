@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en">
+<head>{{ theme:partial name="metadata" }}</head>
+<body>
+{{ theme:partial name="header" }}
+<section class="page-hero border-bottom"><div class="container"><p class="text-uppercase text-primary fw-semibold small mb-2">Blog Layout</p><h1 class="display-5 fw-bold mb-2">{{ template:title }}</h1><p class="lead text-secondary mb-0">A clean article landing page layout for posts, categories, and blog index pages.</p></div></section>
+<main class="section-pad"><div class="container"><div class="row g-4"><div class="col-lg-8"><article class="card border-0 shadow-sm mb-4"><img class="card-img-top blog-thumb" src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80" alt="Blog feature"><div class="card-body p-4"><span class="badge text-bg-primary mb-3">Featured</span><h2 class="h3">Sample featured article card</h2><div>{{ template:body }}</div></div></article><div class="row g-4"><div class="col-md-6"><div class="card h-100 border-0 shadow-sm"><div class="card-body"><h3 class="h5">Article Grid Item</h3><p class="mb-0">Use repeated cards here for recent posts once the blog listing controller is wired into the theme.</p></div></div></div><div class="col-md-6"><div class="card h-100 border-0 shadow-sm"><div class="card-body"><h3 class="h5">Category Highlight</h3><p class="mb-0">This layout gives you space for excerpts, tags, dates, and thumbnail images.</p></div></div></div></div></div><aside class="col-lg-4"><div class="card border-0 shadow-sm"><div class="card-body"><h2 class="h5">Sidebar</h2><ul class="mb-0"><li>Recent posts</li><li>Categories</li><li>Newsletter signup</li><li>Featured CTA</li></ul></div></div></aside></div></div></main>
+{{ theme:partial name="footer" }}
+</body>
+</html>

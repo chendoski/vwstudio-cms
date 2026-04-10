@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>{{ theme:partial name="metadata" }}</head>
+<body>
+{{ theme:partial name="header" }}
+<section class="page-hero border-bottom">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8">
+        <p class="text-uppercase text-primary fw-semibold small mb-2">Interior Page</p>
+        <h1 class="display-5 fw-bold mb-2">{{ template:title }}</h1>
+        <p class="lead text-secondary mb-0">Use this layout for standard content pages, service pages, and landing pages.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<main class="section-pad">
+  <div class="container"><div class="row"><div class="col-lg-8">{{ template:body }}</div><div class="col-lg-4"><div class="card shadow-sm border-0"><div class="card-body"><h2 class="h5">Need a sidebar?</h2><p class="mb-0">This area can later be wired to widgets, featured content, contact cards, or navigation blocks.</p></div></div></div></div></div>
+</main>
+{{ theme:partial name="footer" }}
+</body>
+</html>

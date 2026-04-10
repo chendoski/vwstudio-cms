@@ -1,0 +1,19 @@
+
+
+<div class="links">
+	<ul class="nav nav-pills">
+		{{ navigation:links group="footer" }}
+	</ul>
+</div>
+
+
+{{ helper:date format="Y" }} <a href="{{ url:site }}">{{ settings:site_name }}</a> {{ helper:lang line="all_right_reserved" }}
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+
+
+{{ asset:js file="bootstrap.min.js" }}
+
+
+{{ asset:render_js }}

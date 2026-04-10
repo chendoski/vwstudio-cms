@@ -1,0 +1,14 @@
+Within the navigation the category Content has sub categories of Blog, Files, Pages and Widgets which are all separate modules in codeigniter.  I like to start with a complete Blog module.
+
+The main blog page will be called "Posts" and consist of a row list of all the blogs posts with filters in the top of the page consisting of Status, Category and keyword search using ajax to filter the list of blog posts. Please include pages or modals for adding categories and custom fields. Flow will be as follows:
+Blog -> Posts see above
+Blog -> Categories - List of Categories.  Add category button. Columns of Category and Slug with edit and delete buttons. Make a drag and drop for sorting categories.
+Blog -> Custom Fields - this will use streams. Add Fields button then list of custom fields created for this sites blog.   Rows for the records and columns for Field name, Field Slug, Field type and buttons to edit or delete
+Blog -> Create / edit blog
+
+The create / edit blog page has the following 3 tabs:
+ Content tab:  Text fields of title, slug - auto generated while typing title, status pulldown with live or draft values.  Content field is a textarea with a wysiwyg editor.
+ Custom Fields tab: which will display the user created fields in Blog -> Custom Fields
+ Options tab: category, tags, date. Date field ( calendar popup with current date selected ), Category, tags field that allows user to delete tag within the field like the old version of pyro
+
+I can send screen shots of something similar if that would help.

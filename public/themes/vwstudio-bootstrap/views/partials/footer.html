@@ -1,0 +1,22 @@
+<footer class="footer-cta mt-5 pt-5 pb-4">
+  <div class="container">
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-5">
+        <h3 class="h4">{{ settings:site_name }}</h3>
+        <p class="mb-0">A clean Bootstrap starter theme for VWStudio CMS with flexible home, interior, blog, and gallery layouts.</p>
+      </div>
+      <div class="col-lg-4">
+        <h4 class="h6 text-uppercase">Navigation</h4>
+        {{ navigation:links group="footer" class="list-unstyled d-grid gap-2" }}
+      </div>
+      <div class="col-lg-3">
+        <h4 class="h6 text-uppercase">Contact</h4>
+        <p class="mb-1">{{ settings:contact_email }}</p>
+        <p class="mb-0">{{ settings:site_slogan }}</p>
+      </div>
+    </div>
+    <hr class="border-light opacity-25 my-4">
+    <p class="small mb-0">&copy; {{ helper:date format="Y" }} {{ settings:site_name }}</p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
